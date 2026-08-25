@@ -52,6 +52,4 @@ Regimes: **FedRAMP · CMMC · StateRAMP · HIPAA / HITRUST · CISA ConMon**
 
 ### A note on what's here
 
-Everything in these repositories is **original or sanitized**. Nothing reflects confidential details of any employer, client, or engagement — environments are generalized, indicators are synthetic, evidence samples are mock. That discipline is the same standard I bring to handling regulated and AI-governance material on the job.
-
-📫 [LinkedIn] · [Email] · [Site]
+Everything in these repositories is **original or sanitized**. Nothing reflects confidential details of any employer, client, or engagement — environments are generalized, indicators are synthetic, evidence samples are mock. That discipline is the same standard I bring to handling regulated and AI-governance material as a practicioner.
