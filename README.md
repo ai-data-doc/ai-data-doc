@@ -1,4 +1,4 @@
-# Hi, I'm [Name] 👋
+# Hi, I'm the AI-Data-Doc  
 
 **AI governance · GRC engineering · incident response.** I make governance, risk, and compliance *executable* — including for AI systems — through controls as code, automated evidence, and continuous monitoring, and I lead the incidents when those controls are tested for real.
 
